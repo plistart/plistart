@@ -12,7 +12,7 @@
   <div class="hero-inner">
     <img src="assets/app-icon.png" class="app-icon" alt="PlistArt">
     <div class="hero-copy">
-      <div class="eyebrow">PlistArt v4.59</div>
+      <div class="eyebrow">PlistArt v4.64</div>
       <h1 data-ko="PlistArt 사용자 매뉴얼" data-en="PlistArt User Manual">PlistArt 사용자 매뉴얼</h1>
       <p data-ko="YouTube 영상 링크를 그룹별로 정리하고, 원하는 영상만 골라 편리하게 반복 재생하는 방법을 안내합니다."
          data-en="Learn how to organize YouTube links by group and replay only the videos you need.">
@@ -49,7 +49,9 @@
       style="margin:0 0 12px 0;">
       화면과 기능을 더 자세히 확인하려면 아래의 상세 사용자 매뉴얼을 열어보세요.
     </p>
-    <a href="PlistArt_UserManual.pdf"
+    <a id="fullManualLink" href="PlistArt_UserManual.pdf"
+       data-href-ko="PlistArt_UserManual.pdf"
+       data-href-en="PlistArt_UserManual_en.pdf"
        target="_blank"
        rel="noopener"
        data-ko="📘 상세 사용자 매뉴얼 (PDF) 보기"
@@ -126,13 +128,14 @@
     </p>
   </div>
   <ol class="steps">
-    <li><b data-ko="플레이리스트 저장" data-en="Save Playlist">플레이리스트 저장</b><span data-ko="환경 설정에서 현재 플레이리스트를 파일로 저장합니다." data-en="Save the current playlist to a file from Settings.">환경 설정에서 현재 플레이리스트를 파일로 저장합니다.</span></li>
-    <li><b data-ko="파일 공유" data-en="Share the file">파일 공유</b><span data-ko="메신저, 이메일, 클라우드 등으로 공유합니다." data-en="Share it using messenger, email, cloud storage, or another method.">메신저, 이메일, 클라우드 등으로 공유합니다.</span></li>
-    <li><b data-ko="플레이리스트 불러오기" data-en="Import Playlist">플레이리스트 불러오기</b><span data-ko="받은 사람은 파일을 불러와 동일한 목록을 바로 사용할 수 있습니다." data-en="The recipient imports the file and can immediately use the same playlist.">받은 사람은 파일을 불러와 동일한 목록을 바로 사용할 수 있습니다.</span></li>
+    <li><b data-ko="저장 범위 선택" data-en="Choose what to save">저장 범위 선택</b><span data-ko="전체 플레이리스트를 저장하거나, 원하는 그룹만 선택하여 저장할 수 있습니다." data-en="Save the entire playlist, or choose only the groups you want to save.">전체 플레이리스트를 저장하거나, 원하는 그룹만 선택하여 저장할 수 있습니다.</span></li>
+    <li><b data-ko="그룹 선택 및 파일명 지정" data-en="Select groups and name the file">그룹 선택 및 파일명 지정</b><span data-ko="선택 저장 시 필요한 그룹을 하나 이상 고르고, 저장 직전에 파일명을 원하는 이름으로 수정할 수 있습니다." data-en="When saving selected groups, choose one or more groups and edit the suggested file name before saving.">선택 저장 시 필요한 그룹을 하나 이상 고르고, 저장 직전에 파일명을 원하는 이름으로 수정할 수 있습니다.</span></li>
+    <li><b data-ko="파일 공유" data-en="Share the file">파일 공유</b><span data-ko="저장한 파일을 메신저, 이메일, 클라우드 등으로 다른 사용자에게 전달합니다." data-en="Send the saved file to another user through messenger, email, cloud storage, or another method.">저장한 파일을 메신저, 이메일, 클라우드 등으로 다른 사용자에게 전달합니다.</span></li>
+    <li><b data-ko="플레이리스트 불러오기" data-en="Import Playlist">플레이리스트 불러오기</b><span data-ko="받은 사용자는 대체 또는 삽입 방식을 선택해 파일을 적용할 수 있습니다. 삽입 시 같은 이름의 그룹에는 항목이 추가되고, 없는 그룹은 새로 만들어집니다." data-en="The recipient can import using Replace or Insert. With Insert, items are added to matching group names and missing groups are created automatically.">받은 사용자는 대체 또는 삽입 방식을 선택해 파일을 적용할 수 있습니다. 삽입 시 같은 이름의 그룹에는 항목이 추가되고, 없는 그룹은 새로 만들어집니다.</span></li>
   </ol>
-  <p class="tip" data-ko="불러오기 전에 현재 플레이리스트는 자동으로 백업되며, 필요한 경우 이전 목록을 복원할 수 있습니다."
-     data-en="The current playlist is automatically backed up before importing, and can be restored if needed.">
-     불러오기 전에 현재 플레이리스트는 자동으로 백업되며, 필요한 경우 이전 목록을 복원할 수 있습니다.
+  <p class="tip" data-ko="불러오기 전에 현재 플레이리스트는 자동으로 백업됩니다. 전체 목록뿐 아니라 필요한 그룹만 골라 공유할 수 있어 사용자 간 플레이리스트 공유가 더욱 편리합니다."
+     data-en="The current playlist is automatically backed up before importing. You can share either the full playlist or only selected groups, making playlist sharing between users much easier.">
+     불러오기 전에 현재 플레이리스트는 자동으로 백업됩니다. 전체 목록뿐 아니라 필요한 그룹만 골라 공유할 수 있어 사용자 간 플레이리스트 공유가 더욱 편리합니다.
   </p>
 </section>
 <section id="faq">
@@ -150,10 +153,29 @@
     <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener" data-ko="YouTube 서비스 약관" data-en="YouTube Terms">YouTube 서비스 약관</a>
     <a href="mailto:plistartmaster@gmail.com">plistartmaster@gmail.com</a>
   </div>
-  <p data-ko="본 매뉴얼은 PlistArt v4.59 기준입니다." data-en="This manual is based on PlistArt v4.59.">본 매뉴얼은 PlistArt v4.59 기준입니다.</p>
+  <p data-ko="본 매뉴얼은 PlistArt v4.64 기준입니다." data-en="This manual is based on PlistArt v4.64.">본 매뉴얼은 PlistArt v4.64 기준입니다.</p>
 </section>
 </main>
 <button id="toTop" class="top">↑</button>
 <script src="manual.js"></script>
+<script>
+(function () {
+  const pdfLink = document.getElementById('fullManualLink');
+  if (!pdfLink) return;
+
+  function setPdfForLanguage(lang) {
+    pdfLink.href = lang === 'en' ? pdfLink.dataset.hrefEn : pdfLink.dataset.hrefKo;
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(function (button) {
+    button.addEventListener('click', function () {
+      setPdfForLanguage(button.dataset.lang || 'ko');
+    });
+  });
+
+  const active = document.querySelector('.lang-btn.active');
+  setPdfForLanguage(active ? active.dataset.lang : 'ko');
+})();
+</script>
 </body>
 </html>
