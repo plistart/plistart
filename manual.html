@@ -163,18 +163,28 @@
   const pdfLink = document.getElementById('fullManualLink');
   if (!pdfLink) return;
 
-  function setPdfForLanguage(lang) {
-    pdfLink.href = lang === 'en' ? pdfLink.dataset.hrefEn : pdfLink.dataset.hrefKo;
+  function syncPdfLink() {
+    const lang = (document.documentElement.lang || 'ko').toLowerCase();
+    pdfLink.href = lang.startsWith('en')
+      ? 'PlistArt_UserManual_en.pdf'
+      : 'PlistArt_UserManual.pdf';
   }
+
+  // manual.js changes <html lang="..."> when the language button is pressed.
+  // Watch that value so the PDF link always follows the selected language.
+  new MutationObserver(syncPdfLink).observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ['lang']
+  });
 
   document.querySelectorAll('.lang-btn').forEach(function (button) {
     button.addEventListener('click', function () {
-      setPdfForLanguage(button.dataset.lang || 'ko');
+      // Run after manual.js has applied the new language.
+      setTimeout(syncPdfLink, 0);
     });
   });
 
-  const active = document.querySelector('.lang-btn.active');
-  setPdfForLanguage(active ? active.dataset.lang : 'ko');
+  syncPdfLink();
 })();
 </script>
 </body>
